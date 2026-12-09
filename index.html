@@ -16,8 +16,10 @@
         <a href="#about">关于我</a>
         <a href="#skills">技能</a>
         <a href="#projects">项目</a>
+        <a href="#game">小游戏</a>
         <a href="#contact">联系</a>
       </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="切换深色或浅色模式">🌙</button>
     </div>
   </header>
 
@@ -26,11 +28,11 @@
     <div class="container hero-inner">
       <div class="avatar">👨‍💻</div>
       <h1>你好，我是 <span class="accent">FZY</span></h1>
-      <p class="subtitle">一名正在学习编程的计算机专业学生</p>
+      <p class="subtitle"><span id="typed">一名正在学习编程的计算机专业学生</span><span class="cursor">|</span></p>
       <p class="desc">喜欢用代码把想法变成现实，也喜欢游戏、动漫和一切有趣的事物。</p>
       <div class="hero-btns">
         <a class="btn primary" href="#projects">看看我的项目</a>
-        <a class="btn ghost" href="#contact">联系我</a>
+        <a class="btn ghost" href="#game">玩个小游戏</a>
       </div>
     </div>
   </section>
@@ -38,8 +40,8 @@
   <!-- 关于我 -->
   <section id="about" class="section">
     <div class="container">
-      <h2 class="section-title">关于我</h2>
-      <div class="card about-card">
+      <h2 class="section-title reveal">关于我</h2>
+      <div class="card about-card reveal">
         <p>我是一名计算机科学与技术专业的本科生，目前正在学习 C 语言、数据结构、数字电路等课程。</p>
         <p>我相信“写代码”和“做实验”一样，需要不断动手调试。遇到报错不可怕，学会看错误信息、定位问题，才是真正的成长。</p>
         <ul class="about-tags">
@@ -54,19 +56,19 @@
   <!-- 技能 -->
   <section id="skills" class="section alt">
     <div class="container">
-      <h2 class="section-title">我的技能</h2>
+      <h2 class="section-title reveal">我的技能</h2>
       <div class="grid-3">
-        <div class="card skill-card">
+        <div class="card skill-card reveal">
           <div class="skill-icon">🧩</div>
           <h3>C 语言</h3>
           <p>变量、分支循环、数组、函数、指针与结构体，能完成基础算法题。</p>
         </div>
-        <div class="card skill-card">
+        <div class="card skill-card reveal">
           <div class="skill-icon">🌐</div>
           <h3>HTML / CSS</h3>
           <p>语义化标签、Flex/Grid 布局、响应式页面与基础动画。</p>
         </div>
-        <div class="card skill-card">
+        <div class="card skill-card reveal">
           <div class="skill-icon">⚙️</div>
           <h3>Git 与 GitHub</h3>
           <p>init、add、commit、push，使用分支管理代码并部署静态网页。</p>
@@ -75,20 +77,20 @@
     </div>
   </section>
 
-  <!-- 项目（第一版先放占位） -->
+  <!-- 项目 -->
   <section id="projects" class="section">
     <div class="container">
-      <h2 class="section-title">我的项目</h2>
+      <h2 class="section-title reveal">我的项目</h2>
       <div class="grid-3">
-        <div class="card project-card">
+        <div class="card project-card reveal">
           <h3>个人主页</h3>
           <p>就是你现在看到的这个页面，使用 HTML + CSS + JavaScript 制作。</p>
         </div>
-        <div class="card project-card">
+        <div class="card project-card reveal">
           <h3>C 语言练习集</h3>
           <p>符号函数、Fibonacci 数列、素数和等课后编程题。</p>
         </div>
-        <div class="card project-card">
+        <div class="card project-card reveal">
           <h3>更多作品</h3>
           <p>后续会把课程实验和小工具陆续放到这里。</p>
         </div>
@@ -96,9 +98,26 @@
     </div>
   </section>
 
+  <!-- 互动小游戏：猜数字 -->
+  <section id="game" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">互动小工具 · 猜数字</h2>
+      <div class="card game-card reveal">
+        <p class="game-tip">我已经想好了一个 <strong>1～100</strong> 之间的整数，来猜猜看吧！</p>
+        <div class="game-row">
+          <input id="guessInput" type="number" min="1" max="100" placeholder="输入 1~100 的整数" />
+          <button id="guessBtn" class="btn primary" type="button">猜一猜</button>
+          <button id="restartBtn" class="btn ghost" type="button">重新开始</button>
+        </div>
+        <p id="guessMsg" class="game-msg">还没有猜测，输入数字后点击“猜一猜”。</p>
+        <p class="game-count">已猜次数：<span id="guessCount">0</span></p>
+      </div>
+    </div>
+  </section>
+
   <!-- 联系 -->
-  <section id="contact" class="section alt">
-    <div class="container contact-box">
+  <section id="contact" class="section">
+    <div class="container contact-box reveal">
       <h2 class="section-title">联系我</h2>
       <p>欢迎一起交流学习，也欢迎给我提建议！</p>
       <p class="contact-line">📧 邮箱：<a href="mailto:your@email.com">your@email.com</a></p>
@@ -112,5 +131,6 @@
     </div>
   </footer>
 
+  <script src="js/main.js"></script>
 </body>
 </html>

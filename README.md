@@ -1,6 +1,6 @@
 # FZY 的个人主页
 
-使用原生 HTML + CSS + JavaScript 制作的响应式个人主页，可直接部署到 GitHub Pages。
+使用原生 HTML + CSS + JavaScript 制作的响应式个人主页，可直接部署到 Gitee Pages。
 
 ## 本地预览
 
@@ -26,4 +26,4 @@ my-homepage/
 
 ## 部署
 
-推送到 GitHub 后，在仓库 Settings → Pages 中选择 `main` 分支根目录即可发布。
+推送到 Gitee 后，在仓库「服务 → Gitee Pages」中选择 `main` 分支、部署目录留空，点击「启动」即可发布（首次使用需先完成 Gitee 实名认证）。
